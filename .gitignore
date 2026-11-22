@@ -2,3 +2,7 @@
 
 #Ignore vscode AI rules
 .github\instructions\codacy.instructions.md
+
+# Homework 8 dataset (large binary, reproducible via checksum)
+homework8/data/
+homework8/data.zip
